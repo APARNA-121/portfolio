@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- font awesome cdn -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <!-- google fonts cdn -->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Lora:ital,wght@0,400..700;1,400..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+      <!-- animate css cdn -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+      <!-- aos animation cdn -->
+      <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+      <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+<body>
+    <div id="container">
+        <!-- navigation bar -->
+         <nav>
+            <!-- logo -->
+             <img src="images/web-developer-design-logo-removebg-preview.png" alt="logo" class="logo">
+             <!-- links -->
+              <ul>
+                <li class="list-items"> 
+                    <a class="links" href="#home">HOME</a>
+                </li>
+                <li class="list-items">
+                    <a class="links" href="#about">ABOUT</a>
+                </li>
+                <li class="list-items">
+                    <a class="links" href="#skill">SKILLS</a>
+                </li>
+                <li class="list-items">
+                    <a class="links" href="#contact">CONTACT</a>
+                </li>
+               
+              </ul>
+         </nav>
+        <!-- home -->
+          <section id="home">
+            <div class="homecontents">
+                <h1 class="animate__animated animate__jackInTheBox" id="username"> I'm Ana <span id="lname">Steel</span> </h1>
+                <p id="userdetails">
+                    This is my official portfolio website to describe all <br>
+                    Details and work experience in Web Development.
+                </p>
+                <a id="download" href="./images/portfolio2-removebg-preview.png" download>DOWNLOAD CV</a>
+            </div>
+            <div class="homeimages">
+                <img class="group1" id="shape" src="./images/portfolio1-removebg-preview.png" alt="shape">
+                <img class="group1" id="girl" src="./images/portfolio2-removebg-preview.png" alt="girl">
+            </div>
+          </section>
+        <!-- about -->
+          <section id="about">
+            <div class="sectionhead">
+                <h2 class="mainhead">About Me</h2>
+                <span class="subhead">Introduction</span>
+            </div>
+            <div class="aboutbody">
+                <div class="aboutimg">
+                    <img data-aos="fade-right" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLQw6mNwERhSSZCq1ezcUt5uTkOklH6YTtPA&s" alt="about me">
+                </div>
+                <div class="aboutcontent">
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Libero incidunt, sit tempore quidem laborum doloremque ipsa, velit adipisci iusto magni est, consectetur dolorum quos eligendi perspiciatis aliquam quasi. Consectetur, unde.</p>
+                    <div class="informations">
+                        <div class="infobox">
+                            <i class="fa-solid fa-user"></i>
+                            <span>Ana Steel</span>
+                        </div>
+                        <div class="infobox">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>9462571359</span>
+                        </div>
+                        <div class="infobox">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>anasteel1@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+          </section>
+        <!-- skills -->
+         <section id="skill">
+            <div class="sectionhead">
+                <h2 class="mainhead">Skills</h2>
+                <span class="subhead">My Skills</span>
+            </div>
+            <div class="skillcontent">
+                <div class="progressbars">
+                    <!-- HTML Progress bar -->
+                        <div class="bars">
+                            <h3 class="barhead">HTML</h3>
+                            <span class="barpercent">92%</span>
+                            <div class="basebar"></div>
+                            <div class="htmlbar basebar"></div>
+                            </div>
+                            <!-- CSS progress bar -->
+                             <div class="bars">
+                            <h3 class="barhead">CSS</h3>
+                            <span class="barpercent">85%</span>
+                            <div class="basebar"></div>
+                            <div class="cssbar basebar"></div>
+                            </div>
+                            <!-- JS progress bar -->
+                             <div class="bars">
+                            <h3 class="barhead">JS</h3>
+                            <span class="barpercent">82%</span>
+                            <div class="basebar"></div>
+                            <div class="JSbar basebar"></div>
+                            </div>
+                            <!-- REACT progress bar -->
+                             <div class="bars">
+                            <h3 class="barhead">REACT</h3>
+                            <span class="barpercent">87%</span>
+                            <div class="basebar"></div>
+                            <div class="REACTbar basebar"></div>
+                            </div>
+                        
+                </div>
+                <div class="skillimage">
+                <img data-aos="fade-left" id="myskillimg" src="https://img-c.udemycdn.com/course/480x270/5178116_6858.jpg" alt="skill image">
+            </div>
+             </div>
+         </section>
+        <!-- contact -->
+         <section id="contact">
+            <div class="sectionhead">
+                <h2 class="mainhead">Contacts</h2>
+                <span class="subhead">My Contacts</span>
+            </div>
+            <div class="iconcollections">
+                <!-- linkedin -->
+                  <div class="icon">
+                    <a href="https://www.linkedin.com/in/aparna-a-213561246/" target="_blank"><i class="fa-brands fa-linkedin-in brands"></i></a>
+                  </div>
+                <!-- github -->
+                 <div class="icon">
+                 <a href="https://www.linkedin.com/in/aparna-a-213561246/" target="_blank"><i class="fa-brands fa-github brands"></i></a>
+                 </div>
+                <!-- twitter -->
+                 <div class="icon">
+                 <a href="https://www.linkedin.com/in/aparna-a-213561246/" target="_blank"><i class="fa-brands fa-twitter brands"></i></a>
+                 </div>
+                <!-- facebbok -->
+                 <div class="icon">
+                 <a href="https://www.linkedin.com/in/aparna-a-213561246/" target="_blank"><i class="fa-brands fa-facebook brands"></i></a>
+                 </div>
+                <!-- whatsapp -->
+                 <div class="icon">
+                 <a href="https://www.linkedin.com/in/aparna-a-213561246/" target="_blank"><i class="fa-brands fa-whatsapp brands"></i></a>
+                 </div>
+                <!-- insta -->
+                 <div class="icon">
+                 <a href="https://www.linkedin.com/in/aparna-a-213561246/" target="_blank"><i class="fa-brands fa-instagram brands"></i></a>
+                 </div>
+                <!-- mail -->
+                 <div class="icon">
+                 <a href="https://www.linkedin.com/in/aparna-a-213561246/" target="_blank"><i class="fa-solid fa-envelope brands"></i></a>
+                 </div>
+            </div>
+         </section>
+         <!-- footer -->
+          <footer>
+          <p id="copyright"> &copy; My Portfolio Website - July 2024, ALL Rights Reserved to &reg; Ana Steel</p>
+          <div class="icon uparrow">
+            <a href="#container"><i class="fa-solid fa-angle-up brands"></i> </a>
+          </div>
+          </footer>
+    </div>
+</body>
+<script>
+  AOS.init();
+</script>
+</html>
